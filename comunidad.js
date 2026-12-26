@@ -47,8 +47,12 @@ form.onsubmit=async e=>{
 };
 const donate=$("donate");
 if(/^https:\/\//.test(CFG.donar||"")){donate.href=CFG.donar;donate.rel="noopener noreferrer"}else{donate.textContent="Donaciones muy pronto";donate.setAttribute("aria-disabled","true")}
+// En el computador se copia el enlace; en el teléfono se abre el menú de compartir.
 $("share").onclick=async()=>{
-  const data={title:"Resonancia",url:location.href.split("#")[0]};
-  try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(data.url);$("share").textContent="Enlace copiado"}}catch{}
+  const b=$("share"),url=location.origin+location.pathname.replace(/[^/]*$/,"");
+  try{
+    if(navigator.share&&matchMedia("(pointer:coarse)").matches)await navigator.share({title:"Resonancia",url});
+    else{await navigator.clipboard.writeText(url);b.textContent="Enlace copiado"}
+  }catch(e){if(e.name!=="AbortError")b.textContent=url}
+  setTimeout(()=>{b.textContent="Compartir la página"},4000);
 };
-
