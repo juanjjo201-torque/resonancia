@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escenarios · Resonancia</title>
+<meta name="theme-color" content="#050A12">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Escenarios · Resonancia">
+<meta property="og:description" content="Once visualizadores a pantalla completa que se mueven con tu audio y responden a tu clic.">
+<meta name="description" content="Once visualizadores a pantalla completa que se mueven con tu audio y responden a tu clic.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23A9E4FF'/%3E%3Cpath d='M19 23v18M32 13v38M45 19v26' stroke='%23050A12' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css?v=2523d0b452">
+<script src="antes.js?v=0a7ddb1c44"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="var(--accent)"/><path d="M19 23v18M32 13v38M45 19v26" stroke="var(--back)" stroke-width="5" stroke-linecap="round"/></svg>Resonancia</a>
+    <nav><a href="sonido.html">Sonido</a><a href="dj.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 44V32C10 18 20 9 32 9s22 9 22 23v12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><rect x="5" y="36" width="15" height="21" rx="7" fill="currentColor"/><rect x="44" y="36" width="15" height="21" rx="7" fill="currentColor"/></svg>DJ</a><a href="escenarios.html" aria-current="page">Escenarios</a><a href="comunidad.html">Comunidad</a></nav>
+    <a class="btn" href="descargar.html">Descargar</a>
+  </div>
+</header>
+<main id="contenido" class="page">
+  <div class="cinema" id="stagebox">
+    <video id="shot" class="loop" muted loop playsinline preload="auto" poster="video/concierto.jpg" src="video/concierto.mp4" aria-label="Escenario Concierto en movimiento"></video>
+    <div class="over">
+      <div class="now">
+        <div><h1 id="name">Concierto</h1><p id="caption"></p><p class="tip" style="justify-content:flex-start;margin-top:6px">Haz clic en el escenario: <b id="effect"></b></p></div>
+        <div class="tools"><button id="try">Probar el efecto</button><button id="clean" aria-pressed="false">Ver sin textos</button><button id="full">Pantalla completa</button><button class="motion">Pausar el movimiento</button></div>
+      </div>
+      <div class="dock">
+        <button class="arrow prev" id="prev" aria-label="Ver escenarios anteriores"></button>
+        <div class="strip" id="strip" role="group" aria-label="Escenarios"></div>
+        <button class="arrow next-one" id="next" aria-label="Ver más escenarios"></button>
+      </div>
+    </div>
+  </div>
+  <section>
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Cada escenario responde a tu clic</h2>
+        <p>En la aplicación y en esta página: la imagen se deforma, salpica o estalla donde toques.</p>
+      </div>
+      <div class="effects reveal">
+        <div><h3>Gota de agua</h3><p>Aurora y Horizonte: anillos sobre el agua con salpicadura. Respiración: una gota suave.</p></div>
+        <div><h3>Curvar el espacio</h3><p>Órbita abre un agujero negro pequeño. Galaxia retuerce las estrellas en un remolino.</p></div>
+        <div><h3>Onda de choque</h3><p>Hiperespacio y Columnas: un anillo que empuja la imagen y separa los colores.</p></div>
+        <div><h3>Explosión</h3><p>Chispas en Concierto y Chimenea, un cohete en Fuegos y una estrella que estalla en Constelación.</p></div>
+      </div>
+      <p class="fine">Los escenarios de espectáculo tienen destellos y cambios de color (como mucho unos tres destellos por segundo). Si eres sensible a la luz, usa los de calma.</p>
+    </div>
+  </section>
+</main>
+<a class="next" href="comunidad.html"><span class="wrap"><span><b>Únete a la comunidad</b><i>Experiencias y apoyo</i></span><em aria-hidden="true"></em></span></a>
+<footer class="site"><div class="wrap"><div><b>Resonancia</b><p>Ecualizador, consola DJ y escenarios para Windows.</p></div><p class="fine">VB-CABLE es de VB-Audio.</p></div></footer>
+<script src="common.js?v=a09744ca22"></script>
+<script src="toque.js?v=266a8c0291"></script>
+<script src="escenarios.js?v=1a695f27ef"></script>
+</body>
+</html>

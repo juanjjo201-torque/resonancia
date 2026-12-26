@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comunidad · Resonancia</title>
+<meta name="theme-color" content="#050A12">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Comunidad · Resonancia">
+<meta property="og:description" content="Experiencias de quienes usan Resonancia y formas de apoyar el proyecto.">
+<meta name="description" content="Experiencias de quienes usan Resonancia y formas de apoyar el proyecto.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23A9E4FF'/%3E%3Cpath d='M19 23v18M32 13v38M45 19v26' stroke='%23050A12' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css?v=2523d0b452">
+<script src="antes.js?v=0a7ddb1c44"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="var(--accent)"/><path d="M19 23v18M32 13v38M45 19v26" stroke="var(--back)" stroke-width="5" stroke-linecap="round"/></svg>Resonancia</a>
+    <nav><a href="sonido.html">Sonido</a><a href="dj.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 44V32C10 18 20 9 32 9s22 9 22 23v12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><rect x="5" y="36" width="15" height="21" rx="7" fill="currentColor"/><rect x="44" y="36" width="15" height="21" rx="7" fill="currentColor"/></svg>DJ</a><a href="escenarios.html">Escenarios</a><a href="comunidad.html" aria-current="page">Comunidad</a></nav>
+    <a class="btn" href="descargar.html">Descargar</a>
+  </div>
+</header>
+<main id="contenido" class="page">
+  <section>
+    <div class="wrap split">
+      <div id="experiencias">
+        <div class="head"><h2>Experiencias</h2><p>Cuenta cómo suena en tu equipo, qué escenario usas o qué mejorarías.</p></div>
+        <div class="voices reveal" id="voices"></div>
+        <form class="card reveal" id="opinion">
+        <label>Tu nombre o apodo<input type="text" name="nombre" minlength="2" maxlength="40" required autocomplete="nickname"></label>
+        <input class="trampa" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <fieldset id="stars"><legend>Tu valoración</legend></fieldset>
+        <label>Tu experiencia<textarea name="texto" minlength="10" maxlength="600" required></textarea></label>
+        <button type="submit" class="btn solid">Enviar mi experiencia</button>
+        <p class="fine" id="sent" role="status" style="margin:0">Se revisa antes de publicarse.</p>
+      </form>
+      </div>
+      <div>
+        <div class="head"><h2>Apoya el proyecto</h2><p>Si Resonancia te gusta, ayuda a que siga creciendo.</p></div>
+        <div class="support reveal">
+        <div class="card"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.4A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.6C20 15.400 12 20 12 20Z"/></svg><h3>Haz una donación</h3><p>La cantidad que quieras, para mejorar la aplicación y sus escenarios.</p><a class="btn solid" id="donate" target="_blank" rel="noopener">Donar</a></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5 15.4 6.500M8.6 13.500l6.800 4"/></svg><h3>Compártela</h3><p>Pásasela a alguien que disfrute la música con buen sonido.</p><button id="share">Compartir la página</button></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4Z"/><path d="M8 9h8M8 12h5"/></svg><h3>Cuenta tu experiencia</h3><p>Tus comentarios deciden qué se mejora en la próxima versión.</p><a class="btn" href="#experiencias">Escribir</a></div>
+      </div>
+    
+      </div>
+    </div>
+  </section>
+</main>
+<a class="next" href="descargar.html"><span class="wrap"><span><b>Descarga Resonancia</b><i>Para Windows 10 o posterior</i></span><em aria-hidden="true"></em></span></a>
+<footer class="site"><div class="wrap"><div><b>Resonancia</b><p>Ecualizador, consola DJ y escenarios para Windows.</p></div><p class="fine">VB-CABLE es de VB-Audio.</p></div></footer>
+<script src="common.js?v=a09744ca22"></script>
+<script src="config.js?v=f9346fa7d6"></script>
+<script src="comunidad.js?v=4dccd5b1b1"></script>
+</body>
+</html>

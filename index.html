@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resonancia: ecualizador, DJ y escenarios para Windows</title>
+<meta name="theme-color" content="#050A12">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Resonancia: ecualizador, DJ y escenarios para Windows">
+<meta property="og:description" content="Ecualizador de audio para Windows con motor propio, consola DJ de dos platos y escenarios visuales que se mueven con tu música.">
+<meta name="description" content="Ecualizador de audio para Windows con motor propio, consola DJ de dos platos y escenarios visuales que se mueven con tu música.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23A9E4FF'/%3E%3Cpath d='M19 23v18M32 13v38M45 19v26' stroke='%23050A12' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css?v=2523d0b452">
+<script src="antes.js?v=0a7ddb1c44"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="var(--accent)"/><path d="M19 23v18M32 13v38M45 19v26" stroke="var(--back)" stroke-width="5" stroke-linecap="round"/></svg>Resonancia</a>
+    <nav><a href="sonido.html">Sonido</a><a href="dj.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 44V32C10 18 20 9 32 9s22 9 22 23v12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><rect x="5" y="36" width="15" height="21" rx="7" fill="currentColor"/><rect x="44" y="36" width="15" height="21" rx="7" fill="currentColor"/></svg>DJ</a><a href="escenarios.html">Escenarios</a><a href="comunidad.html">Comunidad</a></nav>
+    <a class="btn" href="descargar.html">Descargar</a>
+  </div>
+</header>
+<main id="contenido" class="">
+  <div class="home">
+    <video class="loop" muted loop playsinline preload="metadata" poster="video/orbita.jpg" src="video/orbita.mp4" aria-hidden="true"></video>
+    <div class="intro">
+      <h1><span><i>Tu música,</i></span><span><i>en órbita.</i></span></h1>
+      <p>Ecualizador, consola DJ y once escenarios en una sola aplicación para Windows.</p>
+      <div class="actions">
+        <a class="btn solid" href="descargar.html">Descargar para Windows</a>
+        <button id="listen" aria-pressed="false">Escuchar la órbita</button>
+        <button class="motion">Pausar el movimiento</button>
+      </div>
+    </div>
+    <div class="sound" id="sound" hidden role="group" aria-label="Perfil de sonido"><button data-p="Música" aria-pressed="true">Música</button><button data-p="Cine" aria-pressed="false">Cine</button><button data-p="Juegos" aria-pressed="false">Juegos</button><button data-p="Plano" aria-pressed="false">Plano</button></div>
+    <canvas id="wave" aria-hidden="true"></canvas>
+    <a class="down" href="#puertas">Explorar</a>
+  </div>
+  <section class="gates" id="puertas">
+    <h2 class="reveal">Elige por dónde empezar</h2>
+    <nav class="bento reveal" aria-label="Secciones">
+      <a class="card-door stages" href="escenarios.html"><video class="loop" muted loop playsinline preload="none" poster="video/galaxia.jpg" src="video/galaxia.mp4" aria-hidden="true"></video><span class="peek" aria-hidden="true"><img src="video/mini/concierto.jpg" alt=""><img src="video/mini/aurora.jpg" alt=""><img src="video/mini/orbita.jpg" alt=""><img src="video/mini/chimenea.jpg" alt=""><img src="video/mini/horizonte.jpg" alt=""></span><b>Escenarios</b><span>Once mundos que responden a tu clic</span><em aria-hidden="true"></em></a>
+      <a class="card-door eq" href="sonido.html"><span class="art bars" aria-hidden="true"><i style="--h:46%;--i:0"></i><i style="--h:64%;--i:1"></i><i style="--h:78%;--i:2"></i><i style="--h:58%;--i:3"></i><i style="--h:40%;--i:4"></i><i style="--h:34%;--i:5"></i><i style="--h:52%;--i:6"></i><i style="--h:70%;--i:7"></i><i style="--h:86%;--i:8"></i><i style="--h:72%;--i:9"></i></span><b>Sonido</b><span>Ecualizador, efectos y perfiles</span><em aria-hidden="true"></em></a>
+      <a class="card-door decks" href="dj.html"><span class="art turntables" aria-hidden="true"><span class="vinyl a"><span></span></span><span class="vinyl b"><span></span></span></span><b>DJ</b><span>Dos platos y tu biblioteca</span><em aria-hidden="true"></em></a>
+      <a class="card-door people" href="comunidad.html"><img loading="lazy" decoding="async" src="video/horizonte.jpg" alt=""><b>Comunidad</b><span>Experiencias y apoyo</span><em aria-hidden="true"></em></a>
+    </nav>
+  </section>
+</main>
+<footer class="site"><div class="wrap"><div><b>Resonancia</b><p>Ecualizador, consola DJ y escenarios para Windows.</p></div><p class="fine">VB-CABLE es de VB-Audio.</p></div></footer>
+<script src="common.js?v=a09744ca22"></script>
+<script src="toque.js?v=266a8c0291"></script>
+<script src="inicio.js?v=1fe636f64f"></script>
+</body>
+</html>

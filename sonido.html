@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonido · Resonancia</title>
+<meta name="theme-color" content="#050A12">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Sonido · Resonancia">
+<meta property="og:description" content="El ecualizador y la cadena de sonido de Resonancia. Pruébalo en el navegador.">
+<meta name="description" content="El ecualizador y la cadena de sonido de Resonancia. Pruébalo en el navegador.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23A9E4FF'/%3E%3Cpath d='M19 23v18M32 13v38M45 19v26' stroke='%23050A12' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css?v=2523d0b452">
+<script src="antes.js?v=0a7ddb1c44"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="var(--accent)"/><path d="M19 23v18M32 13v38M45 19v26" stroke="var(--back)" stroke-width="5" stroke-linecap="round"/></svg>Resonancia</a>
+    <nav><a href="sonido.html" aria-current="page">Sonido</a><a href="dj.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 44V32C10 18 20 9 32 9s22 9 22 23v12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><rect x="5" y="36" width="15" height="21" rx="7" fill="currentColor"/><rect x="44" y="36" width="15" height="21" rx="7" fill="currentColor"/></svg>DJ</a><a href="escenarios.html">Escenarios</a><a href="comunidad.html">Comunidad</a></nav>
+    <a class="btn" href="descargar.html">Descargar</a>
+  </div>
+</header>
+<main id="contenido" class="page">
+  <div class="hero wrap" style="min-height:calc(100svh - 73px);padding-block:40px" id="probar">
+    <div class="reveal">
+      <h1>Tócalo aquí mismo</h1>
+      <p>Arrastra los puntos, elige un perfil y escucha cómo cambia. Motor de audio propio en C++ en la aplicación; en esta página, las 10 bandas.</p>
+      <div class="actions">
+        <button id="play" aria-pressed="false">Escuchar la demo</button>
+        <button id="pick">Probar con mi canción</button>
+        <input id="file" type="file" accept="audio/*" hidden>
+      </div>
+      <small id="status" role="status">Tu archivo se reproduce en el navegador. No se sube a ningún sitio.</small>
+    </div>
+
+    <div class="stage">
+      <canvas id="orbit" aria-label="Ecualizador circular de 10 bandas. Arrastra un punto para cambiar la banda."></canvas>
+      <div class="sr" id="sliders"></div>
+      <div class="chips" id="presets" role="group" aria-label="Perfiles"></div>
+      <p class="hint">Doble clic en un punto lo devuelve a 0 dB.</p>
+    </div>
+  </div>
+
+<section id="sonido">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>El sonido, como lo quieres</h2>
+        <p>Actúa sobre todo lo que suena en tu equipo, antes de que llegue a tus altavoces.</p>
+      </div>
+      <figure class="reveal">
+        <div class="window"><img loading="lazy" decoding="async" src="img/app-ecualizador.jpg" width="1600" height="900" loading="lazy" alt="Pantalla principal de Resonancia: perfiles, ecualizador circular y controles de sonido"></div>
+      </figure>
+      <ol class="chain reveal" aria-label="Cadena de procesamiento"><li><button style="--i:0" aria-pressed="false" data-text="Sube o baja el nivel de entrada, entre −12 y +12 dB.">Preamplificador</button></li><li><button style="--i:1" aria-pressed="false" data-text="Quita el retumbe por debajo de 25 Hz.">Filtro de 25 Hz</button></li><li><button style="--i:2" aria-pressed="true" data-text="Da forma al sonido desde los 31 Hz hasta los 16 kHz.">Ecualizador de 10 bandas</button></li><li><button style="--i:3" aria-pressed="false" data-text="Genera armónicos para que se perciban graves que tu altavoz no alcanza.">Graves psicoacústicos</button></li><li><button style="--i:4" aria-pressed="false" data-text="Realza las voces en el centro de la mezcla.">Claridad de voces</button></li><li><button style="--i:5" aria-pressed="false" data-text="Abre los lados por encima de 200 Hz y deja el grave centrado.">Amplitud estéreo</button></li><li><button style="--i:6" aria-pressed="false" data-text="Reflexiones y reverberación de sala: Estudio, Cine o Concierto.">Espacio 3D</button></li><li><button style="--i:7" aria-pressed="false" data-text="Controla graves, medios y agudos por separado.">Compresor de 3 bandas</button></li><li><button style="--i:8" aria-pressed="false" data-text="Fija el nivel final antes de la protección.">Volumen</button></li><li><button style="--i:9" aria-pressed="false" data-text="Frena los picos para que la señal no distorsione.">Limitador a −1 dBFS</button></li></ol>
+      <p class="chain-text" id="step" aria-live="polite"></p>
+      <div class="stats reveal">
+        <div><b data-count="154" data-pre="−" data-post=" dB">−154 dB</b><span>Distorsión más ruido sin efectos</span><svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path opacity=".25" d="M0 8 C40 8 60 8 100 8 S160 8 200 8"/><path class="run" d="M0 38 H200"/></svg></div>
+        <div><b>&lt;0,001 dB</b><span>Diferencia entre la curva que ves y el sonido</span><svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path stroke-width="6" opacity=".25" d="M0 30 C30 6 60 6 90 24 S150 42 200 14"/><path class="run" d="M0 30 C30 6 60 6 90 24 S150 42 200 14"/></svg></div>
+        <div><b data-count="8" data-pre="≈" data-post=" %">≈8 %</b><span>De un núcleo de CPU con todo activado</span><svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path stroke-width="8" opacity=".2" d="M8 23 H192"/><path stroke-width="8" d="M8 23 H23"/></svg></div>
+        <div><b data-count="59" data-post=" ms">59 ms</b><span>Retardo estimado por el motor</span><svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path opacity=".25" d="M10 23 H190"/><path d="M10 12 V34 M190 12 V34"/><circle class="ping" cx="20" cy="23" r="6" fill="var(--accent)" stroke="none"/></svg></div>
+      </div>
+      <p class="fine">Procesamiento en coma flotante de 64 bits. Pruebas propias a 48 kHz, 27 de noviembre de 2026.</p>
+      <div class="features reveal">
+        <div><h3>Ajuste inteligente</h3><p>Escucha unos 10 segundos y propone un ecualizador, con un máximo de ±6 dB. Se puede deshacer. No mide tus altavoces ni tu habitación.</p></div>
+        <div><h3>Espacio 3D</h3><p>Efecto de sala con reflexiones y reverberación: Estudio, Cine o Concierto.</p></div>
+        <div><h3>Comparar sin efectos</h3><p>Alterna con el original igualando el volumen, para juzgar el cambio y no la subida de nivel.</p></div>
+        <div><h3>Atajos globales</h3><p>Cambia de perfil sin abrir la ventana. En algunos portátiles hay que pulsar también Fn.</p></div>
+      </div>
+      <div class="profiles reveal">
+        <div><h3>Plano <kbd>Ctrl Alt F1</kbd></h3><p>Referencia, sin realces.</p></div>
+        <div><h3>Música <kbd>Ctrl Alt F2</kbd></h3><p>Graves y agudos realzados, medios retirados.</p></div>
+        <div><h3>Cine <kbd>Ctrl Alt F3</kbd></h3><p>Grave profundo, agudos suaves, diálogos claros y estéreo máximo.</p></div>
+        <div><h3>Juegos <kbd>Ctrl Alt F4</kbd></h3><p>Poco grave y mucha presencia.</p></div>
+        <div><h3>Voz <kbd>Ctrl Alt F5</kbd></h3><p>Centrado en la voz.</p></div>
+        <div><h3>Noche <kbd>Ctrl Alt F6</kbd></h3><p>Reduce la diferencia entre sonidos fuertes y suaves.</p></div>
+      </div>
+      <div class="themes">
+        <p>Cinco temas de color. Pruébalos en esta página:</p>
+        <div class="chips" id="themes" role="group" aria-label="Tema de color"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<a class="next" href="dj.html"><span class="wrap"><span><b>Mezcla en modo DJ</b><i>Dos platos y tu biblioteca</i></span><em aria-hidden="true"></em></span></a>
+<footer class="site"><div class="wrap"><div><b>Resonancia</b><p>Ecualizador, consola DJ y escenarios para Windows.</p></div><p class="fine">VB-CABLE es de VB-Audio.</p></div></footer>
+<script src="common.js?v=a09744ca22"></script>
+<script src="sonido.js?v=83f931659d"></script>
+</body>
+</html>
