@@ -7,5 +7,5 @@ window.CONFIG = {
   // Enlace de tu cuenta para recibir donaciones (PayPal.me, Ko-fi, Buy Me a Coffee…).
   donar: "",
   // Dirección pública del instalador (por ejemplo, en GitHub Releases). La usa la versión publicada.
-  instalador: ""
+  instalador: "https://github.com/juanjjo201-torque/resonancia/releases/download/v0.3.1/Resonancia-Setup-0.3.1.exe"
 };
